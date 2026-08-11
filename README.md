@@ -1,6 +1,5 @@
 # CN Futures Prophet Portfolio
 
-Educational demo adapting [Prophet Forecasting For Portfolio Optimisation](https://github.com/egorhowell/Prophet-Forecasting-For-Portfolio-Optimisation) to Chinese futures (`p`, `rb`, `jm`, `ru`) using local tick bins -- not yfinance / AkShare.
 
 ## What is ML vs what is not
 
