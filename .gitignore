@@ -1,0 +1,14 @@
+# Virtualenv / local artifacts
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+
+# Regenerated panel / metrics (keep illustrative PNGs)
+output/*.csv
+output/*.json
+!output/.gitkeep
